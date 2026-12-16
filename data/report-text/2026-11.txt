@@ -1,0 +1,1211 @@
+Coffee exports expand as the I-CIP extends
+its downward trend
+Green coffee prices:
+The ICO Composite Indicator Price (I-CIP) averaged 246.00 US cents/lb in November 2026, down 5.8% from
+October 2026. Increased availability from Brazil and the advancing harvest in Viet Nam weighed on prices,
+reinforced by the weakness of the Brazilian real. The decline affected all four coffee groups, with the Robustas
+recording the largest fall amid particularly strong increases in availability. Competition from lower-grade
+Brazilian Arabicas for use in blends may have further exacerbated the downward pressure on Robusta prices.
+• The prices of the Brazilian Naturals, Colombian Milds and Other Milds decreased by 5.4%, 5.2% and 4.6% in
+November 2026 compared with October 2026, averaging 278.49, 339.23 and 319.71 US cents/lb, respectively.
+• In November, the prices of Robustas declined 8.3% to 150.56 US cents/lb.
+• The arbitrage between the London and New York futures markets narrowed by 1.9% to 130.03 US cents/lb in
+November 2026.
+Exports of coffee:
+In October 2026, global green bean exports totalled 10.84 million bags, up 14.0% as compared with 9.50 million
+bags in October 2025. Only the Other Milds began the new coffee year with a downturn. The groups showed the
+following dynamics in October 2026:
+• Robusta green bean exports increased by 22.9% to 3.66 million bags.
+• Exports of the Colombian Milds increased by 12.7% to 1.18 million bags.
+• Green bean exports of the Brazilian Naturals increased by 12.9% to 4.62 million bags.
+• Shipments of the Other Milds decreased by 0.7% to 1.37 million bags.
+Total Arabica exports increased to 7.18 million bags in October 2026, up 10.0% from 6.52 million bags in
+October 2025. However, the Arabicas’ share of the green bean exports in October 2026 fell to 66.2% from 68.6%
+in October 2025.
+Global exports of all forms of coffee increased by 8.9% to 11.98 million bags in October 2026 as compared with
+11.00 million bags in October 2025. Exports increased in three of the four regions, with the following dynamics
+in October 2026:
+• Exports of all forms of coffee from Asia & Oceania were down 5.9% to 2.94 million bags.
+• Exports of all forms of coffee from Africa increased by 1.0% to 1.60 million bags.
+• South America’s exports of all forms of coffee increased by 19.0% to 7.09 million bags.
+• Exports of all forms of coffee from the Caribbean, Mexico & Central America increased by 4.8% to
+0.35 million bags.
+This report also contains a review covering exports for the full 2025/26 coffee year.
+More data are available on the ICO Coffee Market Intelligence Platform (data.ico.org), a free-to-view interactive
+tool that combines daily market indicators and data on monthly trade, annual production and consumption. More
+detailed data are available through a subscription.
+Coffee Market Report – November 2026 1
+The ICO Composite Indicator Price (I-CIP) averaged 246.00 US cents/lb in November 2026, a 5.8% decrease
+from October 2026. This was the third consecutive monthly decline. Prices ranged between 235.23 and
+254.88 US cents/lb, opening the month at their highest level and closing at 241.74 US cents/lb on
+30 November — 4.2% below the close of October (252.32 US cents/lb). Prices reached a monthly low on
+24 November, their lowest level since 9 June 2026.
+400
+380
+360
+340
+320
+300
+280
+260
+240
+220
+200
+180
+160
+140
+The decline during the month of November was broad-based: every ICO group indicator fell by between
+4.6% and 8.3%, with the largest decline recorded for the Robustas. The Colombian Milds’ and Other Milds’
+prices fell 5.2% and 4.6% in November 2026 compared to October 2026, averaging 339.23 and
+319.71 US cents/lb, respectively. The Brazilian Naturals’ prices fell 5.4% to 278.49 US cents/lb. In the same
+month, the Robustas declined 8.3% to 150.56 US cents/lb. Prices on the London ICE market for the Robustas
+fell by 8.9% to an average of 138.94 US cents/lb, while those on the New York ICE market for the Arabicas
+fell by 5.7% to an average of 268.98 US cents/lb in November 2026.
+Coffee Market Report – November 2026 2
+bl/stnec
+SU
+Figure 1A: I-CIP -Past 2 years
+--2ndDegree Polynomial
+260
+255
+250
+245
+240
+235
+230
+bl/stnec
+SU
+Figure 1B: I-CIP -Previous month (November 2026)
+475
+450
+425
+400
+375
+350
+325
+300
+275
+250
+225
+200
+175
+150
+125
+100
+75
+The Colombian Milds–Other Milds differential decreased 14.6%, from 22.86 to 19.52 US cents/lb, between
+October and November 2026. The Colombian Milds–Brazilian Naturals differential narrowed 4.1% to
+60.74 US cents/lb, whilst the Colombian Milds–Robustas differential narrowed 2.6% to 188.67 US cents/lb.
+The Other Milds–Brazilian Naturals and Other Milds–Robustas differentials moved in opposite directions,
+with the former increasing by 1.8% to 41.22 US cents/lb and the latter decreasing 1.0% to
+169.16 US cents/lb. The Brazilian Naturals–Robustas differential contracted 1.8% to 127.94 US cents/lb.
+The arbitrage between the London and New York futures markets declined by 1.9% to 130.03 US cents/lb
+in November 2026. However, the daily arbitrage widened from 115.93 US cents/lb on 11 November to
+141.47 US cents/lb on 25 November as Robusta futures came under increasing pressure. On 25 November,
+the London futures indicator reached 125.08 US cents/lb, its lowest level since 4 January 2024, while the
+New York futures indicator reached its monthly low of 260.00 US cents/lb on 24 November.
+The decline in prices mainly reflected a greater availability of coffee, alongside the depreciation of the
+Brazilian real. However, low certified stocks of Arabica coffee, uncertainty over Brazil’s 2027/28 crop and
+technical factors in the futures market contributed to temporary recoveries. Table A summarizes the main
+drivers and their potential effects.
+Table A - Main drivers of prices in November 2026
+Factor Effect on prices Evidence (November 2026)
+The Brazilian Coffee Exporters’ Council (Conselho dos
+Exportadores de Café do Brasil – Cecafé), a trade association
+representing Brazil’s coffee export industry, reported record
+October shipments of 5.33 million bags on 11 November.
+Brazilian supply Bearish
+On 16 November, the United States Department of
+Agriculture’s Brasília office revised its 2026/27 crop
+estimate from 71.9 to 72.5 million bags (+15.1% year
+on year).
+Coffee Market Report – November 2026 3
+bl/stnec
+SU
+Figure 2: ICO Group Indicator Daily Prices
+Colombian Milds Other Milds Brazilian Naturals Robustas
+Factor Effect on prices Evidence (November 2026)
+Viet Nam’s 2026/27 harvest advanced, increasing nearby
+availability. October green bean exports of the Robustas
+Robusta Bearish for the from Brazil and Viet Nam rose 104% and 46% year on year,
+availability Robustas respectively. Competition from lower-grade Brazilian
+Arabicas for use in blends may have added to the pressure
+on the Robustas.
+Following the depreciation in late October, the real
+Bearish for much of weakened to nearly BRL 6.00 per US dollar on 23 November,
+the month; before recovering to around BRL 5.54 on 27 November. A
+Brazilian real
+supportive later in weaker real supports local-currency returns from dollar-
+the month denominated coffee sales and can encourage producer
+selling - see below for more details.
+Arabica certified stocks fell to 186,414 bags on 16
+November, a 27-year low, then subsequently recovered as
+Two-sided: scarcity Brazilian coffee arrived for grading. European Union
+Certified stocks supported the Deforestation Regulation (EUDR) preparations may have
+and EUDR Arabicas; arrivals contributed both to withdrawals and to higher shipments
+eased pressure ahead of the 30 December application date for large and
+medium-sized operators. The magnitude of this effect
+remains uncertain.
+Rainfall supported early flowering in Brazil, but excessive
+levels raised concerns about fruit retention for the 2027/28
+crop. The US National Oceanic and Atmospheric
+Administration’s (NOAA) 12 November outlook reported
+that El Niño conditions continued to strengthen and set a
+Weather and
+Two-sided greater than 79% probability of strong to very strong El
+climate
+Niño conditions persisting through January–March 2027. Its
+implications for global coffee production remain uncertain
+and are expected to differ between origins, with Indonesia
+likely to be among the most negatively exposed – see below
+for more details.
+The Brazilian real and its influence on international coffee prices
+Movements in the Brazilian real against the US dollar were an important factor shaping international coffee
+prices in November 2026. Following the second round of the Brazilian presidential election on 25 October
+2026, the Brazilian real depreciated sharply, amid perceived uncertainty over the country’s economic and
+fiscal outlook. The depreciation continued throughout much of November, with the exchange rate reaching
+BRL 5.97 per US dollar on 23 November, before recovering to BRL 5.54 on 27 November.
+As the world’s largest producer and exporter of coffee, Brazil plays a significant role in international price
+formation. Whilst international coffee prices are denominated in US dollars, Brazilian producers receive
+their revenues predominantly in the local currency.
+Coffee Market Report – November 2026 4
+In November, the depreciation of the Brazilian real and the decline in international coffee prices largely
+offset each other, keeping coffee prices in local currency relatively stable. This helped maintain producers’
+incentives to sell, even though selling activity was reportedly lower in November than in October. More
+importantly, the weaker real enabled Brazilian exporters to offer coffee at more competitive prices in
+international markets relative to other origins, without a corresponding reduction in prices received by
+Brazilian producers.
+However, the benefits of a weaker real for Brazilian producers need to be considered alongside the higher
+local-currency cost of imported or US dollar-linked inputs, such as fertilizers and crop protection products,
+which may constrain investment in future production. Producers’ selling decisions are also influenced by
+their financial positions, expectations regarding future coffee prices and exchange rates, as well as
+financing and storage costs.
+El Niño: a significant but uncertain risk to the production outlook
+The strengthening of El Niño remains a source of uncertainty for the global coffee production outlook,
+particularly for the 2027/28 coffee year. In its 12 November 2026 update, the NOAA indicated a greater
+than 79% probability of strong to very strong El Niño conditions persisting through January–March 2027.
+While it is anticipated to have an overall negative impact on the coming harvests, the intensity of an El
+Niño event does not necessarily determine the magnitude or even direction of its impact on coffee
+production at the country level. Historical data suggest that the impact of El Niño varies considerably across
+producing countries, and even across producing regions within individual countries.
+The impact on global coffee production ultimately depends on the geographical distribution, timing,
+duration and intensity of weather anomalies, their coincidence with critical stages of crop development,
+and the capacity of producers to mitigate their effects. Production losses in some origins may also be
+partially offset by more favourable conditions in others. As such, while El Niño represents an upside risk to
+international coffee prices and may contribute to increased price volatility, it is still too early to establish
+with certainty its impact on global coffee production.
+Price volatility
+The volatility of the I-CIP was 7.8% in November 2026, 0.9 percentage points below the figure of 8.7% for
+October. Volatility for the Colombian Milds, Other Milds, Brazilian Naturals and Robustas was 7.4%, 8.4%,
+9.2% and 7.6%, respectively; the New York and London futures stood at 9.6% and 7.8%.
+215
+195
+175
+155
+135
+115
+95
+75
+55
+35
+15
+Coffee Market Report – November 2026 5
+bl/stnec
+SU
+Figure 3: Arbitrage between New York
+and London futures markets
+20%
+15%
+10%
+5%
+0%
+ytilitaloV
+Figure 4: Rolling 30-day volatility of
+the I-CIP
+US certified stocks of Arabica coffee rose to 0.30 million bags at the end of November 2026 from
+0.23 million bags at the end of October. Despite the recovery, stocks remained 31% below their level a year
+earlier. London certified stocks of Robusta coffee fell to 0.98 million bags at the end of November 2026
+from 1.13 million bags at the end of October. Despite the decline, the Robusta stocks were still 34% above
+their level a year earlier.
+1.60
+1.40
+1.20
+1.00
+0.80
+0.60
+0.40
+0.20
+0.00
+Dec-25 Jan-26 Feb-26 Mar-26 Apr-26 May-26 Jun-26 Jul-26 Aug-26 Sep-26 Oct-26 Nov-26
+Monthly export analysis – October 2026
+Exports by coffee group – green beans
+In October 2026, global green bean exports totalled 10.84 million bags, up 14.0% as compared with
+9.50 million bags in October 2025. The October upturn was in sharp contrast to the usual seasonal decline
+experienced between September and October (Figures I and II). The Robustas made the largest contribution
+to the year-on-year growth in the exports of green beans, followed by the Brazilian Naturals. The Other
+Milds were the only group to record a decline (Figure III).
+Figure I: Monthly green bean exports - World Figure II: Monthly green bean share - World
+Coffee Market Report – November 2026 6
+sgab
+gk06
+fo
+snoilliM
+Figure 5: Certified Stocks
+Source: ICE
+ICE Futures Europe (London) ICE Futures US (New York)
+13.0
+12.0
+11.0
+10.0
+9.0
+8.0
+7.0
+Oct NovDec Jan FebMarAprMayJun Jul AugSep
+sgaB
+gk-06
+noilliM
+Range 21/22-25/26 25/26 26/27
+Figure III: Monthly year-on-year changes - Groups
+In October 2026, the Arabicas’ share of the green
+1.4
+1.2 bean exports decreased to 66.2%, compared to
+1.0
+68.6% in October 2025.
+0.8
+0.6
+0.4
+0.2
+0.0
+-0.2
+Brazilian Colombian Other All
+Robustas
+Naturals Milds Milds Greens
+Oct 0.53 0.13 -0.01 0.68 1.33
+Green bean exports of the Robustas increased by 22.9% to 3.66 million bags in October 2026, up from
+2.98 million bags in October 2025 (Figure IV). This marked the fourth consecutive month of positive
+growth. The increase in October was driven mainly by Brazil and Viet Nam, whose Robusta exports jumped
+by 103.8% and 45.6% to 0.91 million bags and 1.32 million bags, respectively (Figures V and VI).
+Figure IV: Monthly Robusta exports – World Figure V: Monthly Robusta exports – Brazil
+Figure VI: Monthly Robusta exports – Viet Nam
+Viet Nam’s shipments increased by 45.6% in October
+2026 compared with the same month a year earlier.
+Indonesia’s decline partly offset the increases of
+Brazil and Viet Nam, with their shipments down
+29.5% to 0.48 million bags from 0.68 million bags a
+year ago.
+Exports of the Colombian Milds increased by 12.7% to 1.18 million bags in October 2026 from
+1.05 million bags in October 2025 (Figure VII). Colombia was the main driver of this group’s upturn in
+October, with its exports having risen by 8.9% to 1.08 million bags from 0.99 million bags in October 2025
+(Figure VIII).
+Coffee Market Report – November 2026 7
+sgab
+gk-06
+noilliM
+5.5
+5.0
+4.5
+4.0
+3.5
+3.0
+2.5
+2.0
+Oct NovDec Jan Feb Mar AprMay Jun Jul AugSep
+sgaB
+gk-06
+noilliM
+1,000
+800
+600
+400
+200
+0
+OctNovDec Jan FebMarAprMayJun Jul AugSep
+Range 21/22-25/26 25/26 26/27
+sgaB
+gk-06
+000'
+Range 21/22-25/26 25/26 26/27
+4.0
+3.0
+2.0
+1.0
+0.0
+Oct NovDec Jan Feb Mar AprMay Jun Jul AugSep
+sgaB
+gk-06
+noilliM
+Range 21/22-25/26 25/26 26/27
+Figure VII: Monthly Colombian Milds exports – Figure VIII: Monthly Colombian Milds exports –
+World Colombia
+1.4
+1.2
+1.0
+0.8
+0.6
+Oct NovDec Jan Feb Mar AprMay Jun Jul AugSep
+Figure IX: Monthly Colombian Milds exports –
+Tanzania
+Tanzania also contributed to the group’s increase,
+with its exports rising by 200.8% to 0.05 million
+bags in October 2026 as compared with 0.02 million
+bags in October 2025 (Figure IX).
+Green bean exports of the Brazilian Naturals increased by 12.9% to 4.62 million bags in October 2026 from
+4.09 million bags in October 2025 (Figure X). October’s increase was driven by Brazil, where exports of the
+Brazilian Naturals were up to 4.12 million bags in October 2026 from 3.39 million bags a year earlier
+(Figure XI). It is the highest October level on record, 6.3% above the previous record of 3.88 million bags,
+observed in coffee year 2024/25.
+Figure X: Monthly Brazilian Naturals exports – Figure XI: Monthly Brazilian Naturals exports –
+World Brazil
+Coffee Market Report – November 2026 8
+sgaB
+gk-06
+noilliM
+1.4
+1.2
+1.0
+0.8
+0.6
+Oct NovDec Jan Feb Mar AprMay Jun Jul AugSep
+Range 21/22-25/26 25/26 26/27
+sgaB
+gk-06
+noilliM
+Range 21/22-25/26 25/26 26/27
+120
+100
+80
+60
+40
+20
+0
+Oct NovDec Jan FebMar AprMayJun Jul AugSep
+sgaB
+gk-06
+000'
+Range 21/22-25/26 25/26 26/27
+5.0
+4.5
+4.0
+3.5
+3.0
+2.5
+2.0
+Oct NovDec Jan Feb Mar AprMay Jun Jul AugSep
+sgaB
+gk-06
+noilliM
+4.5
+4.0
+3.5
+3.0
+2.5
+2.0
+1.5
+Oct NovDec Jan Feb Mar AprMay Jun Jul AugSep
+Range 21/22-25/26 25/26 26/27
+sgaB
+gk-06
+noilliM
+Range 21/22-25/26 25/26 26/27
+Shipments of the Other Milds decreased by 0.7% to 1.37 million bags in October 2026 from 1.38 million
+bags in the same period in 2025 (Figure XII). Peru was the main driver of the downturn, where exports fell
+by 26.4% to 0.48 million bags from 0.66 million bags in October 2025 (Figure XIII). The increases of Mexico,
+Guatemala and Brazil partly offset Peru’s decline, with their combined shipments up 162.5% to 0.26 million
+bags from 0.10 million bags a year ago.
+Figure XII: Monthly Other Milds exports – World Figure XIII: Monthly Other Milds exports – Peru
+3.0
+2.5
+2.0
+1.5
+1.0
+0.5
+Oct NovDec Jan Feb Mar AprMay Jun Jul AugSep
+The total Arabica exports increased to 7.18 million bags in October 2026, up 10.0% from 6.52 million bags
+in October 2025. However, the Arabicas’ share of the green bean exports in October 2026 fell to 66.2% from
+68.6% in October 2025.
+Coffee Market Report – November 2026 9
+sgaB
+gk-06
+noilliM
+800
+600
+400
+200
+0
+Oct NovDec Jan FebMar AprMayJun Jul AugSep
+Range 21/22-25/26 25/26 26/27
+sgaB
+gk-06
+000'
+Range 21/22-25/26 25/26 26/27
+Figure 6: Share of Green Exports by Coffee Species (October)
+2023/24 71.6% 28.4%
+2024/25 70.5% 29.5%
+2025/26 68.6% 31.4%
+2026/27 66.2% 33.8%
+0% 10% 20% 30% 40% 50% 60% 70% 80% 90% 100%
+Arabica Robusta
+Exports by region – all forms of coffee
+Global exports of all forms of coffee increased by 8.9% to 11.98 million bags in October 2026 as compared
+with 11.00 million bags in October 2025. Export volumes expanded in three of the four regions, with Asia
+& Oceania being the only region that experienced a downturn. South America was the main driver of the
+October upturn.
+Figure 7: Total Exports by Producing Regions (October)
+South America
+Caribbean, Mexico
+& Central America
+Asia & Oceania
+Africa
+0.0 1.0 2.0 3.0 4.0 5.0 6.0 7.0 8.0
+Millions of 60-kg Bags
+2023/24 2024/25 2025/26 2026/27
+Exports of all forms of coffee from Asia & Oceania were down 5.9% to 2.94 million bags in October 2026
+from 3.12 million bags in October 2025 (Figure XIV). The region’s downturn in October was led by
+Indonesia, whose exports decreased by 50.9% to 0.59 million bags from 1.20 million bags a year earlier
+(Figure XV). Viet Nam’s increase largely offset Indonesia’s decline, with their shipments up 28.9% to
+1.66 million bags from 1.29 million bags a year ago.
+Figure XIV: Monthly exports – Asia & Oceania Figure XV: Monthly exports – Indonesia
+6.0
+5.0
+4.0
+3.0
+2.0
+1.0
+Oct NovDec Jan Feb Mar AprMay Jun Jul AugSep
+Exports of all forms of coffee from Africa increased by 1.0% in October 2026 to 1.60 million bags from
+1.58 million bags in October 2025 (Figure XVI). This marked the second consecutive month of positive
+growth for the region, following six consecutive months of negative growth. This latest expansion was
+largely driven by Uganda, where exports rose to 0.74 million bags from 0.69 million bags in October 2025,
+a rise of 8.2% (Figure XVII). The declines of Côte d'Ivoire and Ethiopia largely offset Uganda’s increase, with
+their combined shipments down 7.3% to 0.63 million bags from 0.68 million bags a year ago.
+Coffee Market Report – November 2026 10
+sgaB
+gk-06
+noilliM
+1.2
+1.0
+0.8
+0.6
+0.4
+0.2
+Oct NovDec Jan Feb Mar AprMay Jun Jul AugSep
+Range 21/22-25/26 25/26 26/27
+sgaB
+gk-06
+noilliM
+Range 21/22-25/26 25/26 26/27
+Figure XVI: Monthly exports – Africa Figure XVII: Monthly exports – Uganda
+2.3
+2.0
+1.8
+1.5
+1.3
+1.0
+0.8
+Oct NovDec Jan Feb Mar AprMay Jun Jul AugSep
+South America’s exports of all forms of coffee increased by 19.0% to 7.09 million bags in October 2026,
+from 5.96 million bags in October 2025 (Figure XVIII). This marked the sixth consecutive month of positive
+growth for the region, following 17 months of negative growth. The latest upturn was mainly due to Brazil,
+whose exports were up 29.7% to 5.42 million bags from 4.18 million bags a year ago (Figure XIX), marking
+its seventh consecutive month of positive growth following 16 months of negative growth. Over coffee
+years 2021/22 - 2025/26, Brazil accounted for an average 71.6% of South America’s total coffee exports.
+Figure XVIII: Monthly exports – South America Figure XIX: Monthly exports – Brazil
+Exports of all forms of coffee from the Caribbean, Mexico & Central America increased by 4.8% to
+0.35 million bags in October 2026, compared with 0.34 million bags in October 2025 (Figure XX). This
+marked the first monthly increase in six months, ending five consecutive months of contractions between
+May 2026 and September 2026. The region’s latest upturn was mainly driven by Guatemala and Mexico,
+whose combined exports rose by 39.7% to 0.27 million bags from 0.19 million bags in October 2025
+(Figures XXI and XXII).
+Coffee Market Report – November 2026 11
+sgaB
+gk-06
+noilliM
+1.2
+1.0
+0.8
+0.6
+0.4
+0.2
+Oct NovDec Jan Feb Mar AprMay Jun Jul AugSep
+Range 21/22-25/26 25/26 26/27
+sgaB
+gk-06
+noilliM
+Range 21/22-25/26 25/26 26/27
+8.0
+7.0
+6.0
+5.0
+4.0
+3.0
+Oct NovDec Jan Feb Mar AprMay Jun Jul AugSep
+sgaB
+gk-06
+noilliM
+5.5
+5.0
+4.5
+4.0
+3.5
+3.0
+2.5
+2.0
+Oct NovDec Jan Feb Mar AprMay Jun Jul AugSep
+Range 21/22-25/26 25/26 26/27
+sgaB
+gk-06
+noilliM
+Range 21/22-25/26 25/26 26/27
+Figure XX: Monthly exports – Caribbean, Mexico & Figure XXI: Monthly exports – Guatemala
+Central America
+2.5
+2.0
+1.5
+1.0
+0.5
+0.0
+Oct NovDec Jan Feb Mar AprMay Jun Jul AugSep
+Figure XXII: Monthly exports – Mexico
+The declines of Nicaragua and Costa Rica partly
+offset the increases of Guatemala and Mexico, with
+their combined shipments down 54.7% to
+0.04 million bags from 0.09 million bags a year ago.
+Exports of coffee by form
+Green beans were the largest form of coffee exported, accounting for 90.4% of total exports in
+October 2026, while soluble and roasted coffee represented 9.2% and 0.3%, respectively.
+Total exports of soluble coffee decreased by 23.7% to 1.10 million bags in October 2026 from 1.45 million
+bags in October 2025. Viet Nam was the largest exporter of soluble coffee in October 2026, having shipped
+0.32 million bags.
+Exports of roasted beans were down 19.8% in October 2026, reaching 0.04 million bags, compared to
+0.05 million bags in October 2025.
+Coffee Market Report – November 2026 12
+sgaB
+gk-06
+noilliM
+500
+400
+300
+200
+100
+0
+Oct NovDec Jan FebMar AprMayJun Jul AugSep
+Range 21/22-25/26 25/26 26/27
+sgaB
+gk-06
+000'
+Range 21/22-25/26 25/26 26/27
+450
+400
+350
+300
+250
+200
+150
+100
+Oct NovDec Jan FebMar AprMayJun Jul AugSep
+sgaB
+gk-06
+000'
+Range 21/22-25/26 25/26 26/27
+Figure 8: Total Exports by Form (October)
+2023/24 86.0% 0.8% 13.2%
+2024/25 86.4% 0.5% 13.0%
+2025/26 86.4% 0.5% 13.2%
+2026/27 90.4% 0.3% 9.2%
+0 20
+Green Roasted Soluble
+Million 60-kg Bags
+Annual exports analysis – 2025/26
+Green bean exports
+Coffee year 2025/26 marked a significant turning point for the global coffee sector. After several years of
+supply constraints, weather disruptions, and market deficits, the sector experienced a production surplus.
+Growth in trade was driven principally by higher Robusta exports, expanding shipments from Asia &
+Oceania, and the gradual recovery of Brazilian export availability.
+Global green bean exports amounted to 123.91 million bags in coffee year 2025/26, surpassing the previous
+record of 122.33 million bags achieved in coffee year 2024/25. This marked the third consecutive year in
+which green bean exports exceeded 120 million bags.
+The record export volume was achieved despite weaker Arabica shipments, reflecting the growing
+contribution of Robustas to global trade. The Brazilian Naturals remained the world's largest Arabica coffee
+group, while the Colombian Milds and Other Milds continued to provide stability and diversity within the
+Arabica market. Together, these developments indicate a global coffee sector in which the composition of
+green bean exports is becoming more evenly distributed between Arabica and Robusta.
+Comparative performance of the four coffee groups
+Exports 2025/26 Share of world exports
+Coffee group YoY change (%)
+(million bags) 2025/26 (%)
+Brazilian Naturals 36.52 -11.0 29.5
+Colombian Milds 12.24 -11.0 9.9
+Other Milds 25.03 +9.3 20.2
+Robustas 50.12 +12.3 40.4
+World total 123.91 +1.3 100.0
+Arabica Exports
+Total green Arabica exports reached 73.8 million bags in coffee year 2025/26, representing 59.6% of global
+shipments. While this was lower than the 77.7 million bags exported in coffee year 2024/25, Arabicas
+remained the dominant coffee type in international trade. Within the Arabica segment:
+• Exports of Brazilian Naturals decreased by 4.52 million bags, following exceptionally high
+shipments in coffee years 2023/24 and 2024/25
+• Exports of Colombian Milds decreased by 1.52 million bags
+• Exports of Other Milds increased by 2.14 million bags.
+Coffee Market Report – November 2026 13
+Figure XXIII: Green Arabica exports and share of Figure XXIV: Changes in green Arabica exports by
+world green bean exports group, 2025/26 vs 2024/25
+Brazilian Naturals
+Exports of the Brazilian Naturals reached 36.5 million bags in coffee year 2025/26, down 11.0% from
+41.0 million bags in coffee year 2024/25. Despite the decline from the exceptionally high levels of the
+preceding two coffee years, the Brazilian Naturals remained the largest Arabica coffee group traded globally.
+Exports increased by 18.4% between 2010/11 and 2025/26, reaching a peak of 42.2 million bags in coffee
+year 2023/24, illustrating their importance to the global market. The Brazilian Naturals accounted for 49.5%
+of global green Arabica exports and 29.5% of all green bean exports in coffee year 2025/26.
+Brazil remained the main exporter of this group of coffee in coffee year 2025/26, shipping 29.64 million
+bags and accounting for 81.2% of the group’s exports. Its exports declined from 36.15 million bags in
+coffee year 2023/24 and 33.62 million bags in 2024/25, accounting for most of the group’s year-on-year
+decline. The decline reflected lower availability following weather-related supply constraints and tighter
+inventories. Brazil’s total Arabica production fell from 44.62 million bags in coffee year 2023/24 to 40.3
+million bags in 2024/25, before recovering to 41.55 million bags in coffee year 2025/26.
+Ethiopia and Indonesia are the other major exporters of the Brazilian Naturals, exporting 4.66 million bags
+and 0.96 million bags, respectively, in coffee year 2025/26.
+Figure XXV: Exports of the Brazilian Naturals and Figure XXVI: Exports of the Brazilian Naturals,
+share of world green bean and Arabica exports major producers
+Coffee Market Report – November 2026 14
+Colombian Milds
+Exports of the Colombian Milds totalled 12.24 million bags in coffee year 2025/26, down 11.0% from
+13.8 million bags in coffee year 2024/25, but remained broadly consistent with the group’s long-term
+average. Unlike other groups, long-term growth in the exports of the Colombian Milds has been relatively
+modest, increasing from 10.72 million bags in coffee year 2000/01 to 12.24 million bags in coffee year
+2025/26. The group accounted for 16.6% of the total green Arabica exports, and 9.9% of the total green
+bean exports.
+Colombia is the main origin for the Colombian Milds, exporting 11.01 million bags and accounting for
+89.9% of the group’s exports in coffee year 2025/26. Although below the record level of 12.57 million bags
+achieved in coffee year 2016/17, Colombia remained one of the world's largest Arabica exporters and the
+dominant supplier of washed premium Arabicas. With shipments down 11.2%, Colombia accounted for most
+of the group’s overall decline in 2025/26. Kenya and Tanzania, the other two origins in this group,
+respectively exported 0.88 million bags (7.2% of the group’s exports) and 0.36 million bags (2.9% of the
+group’s exports).
+Figure XXVII: Exports of the Colombian Milds and Figure XXVIII: Exports of the Colombian Milds,
+share of world green bean and Arabica exports major producers
+Figure XXIX: Green Arabica exports and coffee
+production - Colombia
+The downturn of the Colombian Milds in coffee
+year 2025/26 resulted from reduced export
+availability in Colombia. Colombian coffee
+production fell by 13.9%, from 14.87 million bags
+in coffee year 2024/25, the third highest level on
+record, to 12.8 million bags in 2025/26. The sharp
+contraction may partly reflect a normalization
+following the exceptionally strong 2024/25 crop
+rather than a structural deterioration in Colombia's
+coffee sector.
+Adverse weather conditions reported during the first half of 2025 disrupted flowering and cherry
+development, reportedly delaying the start of the main coffee year 2025/26 harvest. Excessive rainfall
+during the first six months of coffee year 2025/26 also reportedly negatively impacted production.
+Nevertheless, production remained well above the lows recorded during the La Niña-affected period of
+2021-2022, indicating that Colombia's production base remained relatively resilient in coffee year 2025/26.
+Coffee Market Report – November 2026 15
+Other Milds
+The Other Mild exports reached 25.03 million bags in coffee year 2025/26, up from 22.89 million bags in
+coffee year 2024/25. They were the only Arabica group to record export growth. The Other Milds accounted
+for 33.9% of global green Arabica exports and 20.2% of global green exports in 2025/26. The increase in
+coffee year 2025/26 partially offset declines observed in the Brazilian Naturals and Colombian Milds and
+contributed to maintaining Arabica exports above 73.0 million bags.
+Export performance varied across origins, reflecting differences in production conditions, harvest outcomes
+and export availability. Moreover, growth and market share gains were also increasingly concentrated
+among a small number of exporters, led by Honduras, Peru and Ethiopia. Honduras remained the largest
+exporter with 5.59 million bags (22.3% of the group’s exports), followed by Peru with 4.19 million bags
+(16.7%) and Guatemala with 3.44 million bags (13.7%). In contrast, Ethiopia (2.15 million bags), Mexico
+(1.69 million bags) and Costa Rica (0.94 million bags) experienced a decline in their exports.
+Overall, the main development across exporting countries in 2025/26 was the continued shift of market
+leadership towards Honduras, Peru and Ethiopia, and away from traditional Central American exporters.
+The group's export growth is becoming progressively concentrated among a smaller number of
+expanding origins.
+Figure XXX: Exports of the Other Milds and share Figure XXXI: Exports of the Other Milds, major
+of world green bean and Arabica exports producers
+Figure XXXII: Share of exports of the Other Milds
+Robusta exports
+A defining feature of coffee year 2025/26 was the strength of Robusta exports, which reached a record
+50.12 million bags, up 5.48 million bags (12.3%) from coffee year 2024/25. This was the first year on record
+in which Robusta exports exceeded 50 million bags. The continued rise of the Robustas reflects a structural
+Coffee Market Report – November 2026 16
+shift in the global coffee trade, with this category accounting for more than 40% of the total green exports
+in coffee year 2025/26 compared with around 38% in coffee year 2000/01. Green Robusta exports have
+expanded from 32.07 million bags in coffee year 2000/01 by more than 18 million bags, and now account
+for more than four out of every ten bags traded internationally in coffee year 2025/26.
+Robusta exports remained highly concentrated among a small number of origins. Viet Nam, the world’s
+largest producer and exporter of the Robustas, accounted for 52.6% of all green Robusta exports in coffee
+year 2025/26. Viet Nam was followed by Uganda (13.4%), Brazil (12.2%), Indonesia (11.2%) and India (7.3%).
+These five origins accounted for 96.7% of green Robusta exports in coffee year 2025/26, up steadily from
+75.6% in coffee year 2000/01.
+Figure XXXIII: Exports of the Robusta and share of Figure XXXIV: Exports of the Robusta, major
+world green bean producers
+Figure XXXV: Shares of exports of the Robustas by Figure XXXVI: Combined share of top five green
+origin Robusta exporters
+Main drivers
+The record green coffee exports occurred against a backdrop of historically high prices, expanding
+production, and a global coffee market that recorded a production surplus for the first time in the past five
+years. Export performance differed across coffee groups, with Robusta exports increasing sharply while
+Arabica shipments declined. Trade dynamics in coffee year 2025/26 appear to have been influenced by two
+principal factors:
+• Historically high coffee prices, particularly for the Arabicas.
+• A recovery in global production, especially in Robusta-producing origins.
+Coffee Market Report – November 2026 17
+Global coffee production reached 183.6 million bags in coffee year 2025/26, while world consumption was
+estimated at 180.6 million bags. Production recovered from the supply constraints observed in
+previous years:
+• Arabica production increased from 101.6 million to 104.4 million bags.
+• Robusta production increased from 74.4 million to 79.2 million bags.
+Increased availability from major Robusta origins, particularly Viet Nam and other Asian suppliers,
+supported the expansion in Robusta exports. At the same time, average Robusta prices declined sharply
+from 225.7 US cents/lb in coffee year 2024/25 to 183.6 US cents/lb in coffee year 2025/26. Greater
+availability and wider price differentials may have encouraged demand from roasters seeking cost-effective
+alternatives to high-priced Arabicas, increasing the proportion of Robustas in their blends where technically
+and commercially feasible.
+Figure XXXVII: ICO’s group prices Figure XXXVIII: Arabica-Robusta differentials
+Regional – exports of all forms of coffee
+Global coffee exports reached 142.38 million bags in coffee year 2025/26, an increase of 0.97% compared
+with coffee year 2024/25. Robust expansion in Asia & Oceania and moderate growth in Caribbean, Central
+America & Mexico more than offset decreases in South America and Africa, enabling global exports to
+continue expanding overall.
+Changes, 2025/26
+Volume 2025/26
+Region Growth vs 2024/25 vs 2024/25 Global share
+(Mn 60-kg Bags)
+(Mn 60-kg bags)
+South America 57.26 -6.3% -3.86 40.2%
+Asia & Oceania 51.21 12.8% +5.81 36.0%
+Africa 17.9 -6.7% -1.29 12.6%
+CC America & Mexico 16.01 4.6% +0.7 11.2%
+World 142.38 1.0% +1.36
+Coffee Market Report – November 2026 18
+These results are consistent with a longer-term shift in the geographical composition of the global coffee
+trade. The centre of export growth has increasingly moved toward Asia & Oceania, whose share of the
+global exports has expanded steadily over the past two decades. Meanwhile, South America remains the
+dominant exporting region but is no longer the sole engine of global market growth. Africa’s share of global
+coffee exports followed a U-shaped pattern, declining until 2014/15, when it reached a low of 9.2%, before
+recovering over the subsequent decade. Meanwhile, Central America & Mexico maintained relatively stable
+export volumes from coffee year 2013/14 onwards, albeit accounting for a comparatively smaller share of
+global exports.
+Figure XXXIX: Exports of all forms of coffee – world Figure XL: Share exports of all forms of coffee -
+regions
+Figure XLI: Share of exports of all forms of coffee – Figure XLII: Changes in regional exports of all
+regions, 2025/26 forms of coffee – regions, 2025/26 vs 2020/21
+Asia & Oceania
+Asia & Oceania was the best -performing exporting region in coffee year 2025/26, shipping 51.21 million
+bags, a gain of 12.8% compared with the 45.39 million bags shipped in coffee year 2024/25. The region
+accounted for 36.0% of world exports, narrowing the gap with South America and reinforcing its position
+as one of the key global coffee suppliers. Its increase of 5.81 million bags exceeded the net increase in
+world exports. However, export performance varied among the region’s major suppliers, with the
+exceptional growth observed in Viet Nam and India more than offsetting the decline in Indonesia.
+Coffee Market Report – November 2026 19
+Figure XLIII: Exports of all forms of coffee – Asia & Figure XLIV: Changes in exports of all forms of
+Oceania coffee by origin- Asia & Oceania
+Key country drivers
+• Viet Nam was the main driver of regional growth in coffee year 2025/26, exporting
+32.51 million bags, compared with 27.31 million bags in the previous coffee year. This was the
+largest absolute export increase among coffee-exporting countries worldwide in coffee year
+2025/26.
+• India delivered another year of strong growth, with exports increasing by 25.6% from
+6.12 million bags to 7.69 million bags. It was the second-largest contributor to regional
+export growth.
+• Indonesia was the main negative contributor to the regional export figures in coffee year 2025/26.
+Exports fell by 14.9%, from 10.21 million bags to 8.69 million bags. The contraction followed an
+exceptionally strong coffee year 2024/25. Nevertheless, export volumes remained high by
+historical standards, and Indonesia continued to rank among the world's largest coffee exporters.
+• Laos emerged as a notable secondary contributor to regional growth, surpassing 1 million bags of
+exports for the first time and reaching 1.08 million bags in coffee year 2025/26. Although small
+relative to the region's major exporters, this milestone highlights the gradual diversification of
+export capacity within Asia & Oceania.
+Production expansion was the fundamental driver of export growth in coffee year 2025/26. Regional
+production increased by 8.3% to an estimated 53.071 million bags in coffee year 2025/26, following two
+consecutive years of relative low outputs, namely 45.51 million bags in coffee year 2023/24 and
+49.01 million bags in coffee year 2024/25. The region exported an average 84.2% of its production between
+coffee years 2010/11 and 2025/26.
+The predominance of Robusta production in Asia & Oceania may also have favoured regional exports.
+Robusta production accounted for an average of 85.7% of the region’s total coffee production between
+coffee years 2010/11 and 2025/26. The region would have benefited more from the stronger demand for
+Robustas, spurred on by the price-driven substitution away from the relatively more expensive Arabicas.
+1 Production data here excludes China, while data in Table 3 includes the origin. This is due to China not
+being included in the 2025/26 annual export analysis.
+Coffee Market Report – November 2026 20
+Africa
+Coffee exports decreased in coffee year 2025/26, falling by 6.7%, from 19.19 million bags in coffee year
+2024/25 to 17.9 million bags. Africa accounted for 12.6% of the world’s exports in coffee year 2025/26,
+down from 13.6% in the preceding coffee year. The contraction was broad-based, with the region's five
+major exporters all recording lower shipments. Ethiopia accounted for the largest reduction.
+Exports became increasingly concentrated in Uganda and Ethiopia, the region’s two largest exporters.
+Their combined share of the region’s shipments reached 82.7% in coffee year 2025/26, compared with
+57.7% in 2010/11.
+Figure XLV: Exports of all forms of coffee – Africa Figure XLVI: Changes in exports of all forms of
+coffee by origin – Africa
+Figure XLVII: Share of regional exports by origin - – Figure XLVIII: Exports to production ratio – Africa
+Africa
+Key country drivers
+• Uganda remained the largest exporter in Africa, shipping 7.99 million bags in coffee year 2025/26
+compared with 8.26 million bags in coffee year 2024/25. Exports therefore declined by 3.2%,
+reducing one of the principal sources of regional export growth seen in recent years.
+• Ethiopia remained Africa's second-largest coffee exporter in coffee year 2025/26. Exports reached
+6.82 million bags, a sharp fall from the record 7.43 million bags shipped in coffee year 2024/25.
+Despite the export contraction, Ethiopia still accounted for approximately 38.1% of all African
+coffee exports.
+Coffee Market Report – November 2026 21
+• Kenyan exports fell to 0.91 million bags in coffee year 2025/26, a decrease of 9.2%, while
+shipments from Tanzania decreased sharply to 0.56 million bags in the same coffee year, a decline
+of 17.3%.
+• Côte d'Ivoire exported 0.50 million bags in coffee year 2025/26, compared with 0.57 million bags
+in 2024/25, a decline of 12.2%.
+Africa’s decline in exports in coffee year 2025/26 may have been largely anticipated. In coffee year 2024/25,
+the region exported 19.19 million bags, the fourth-highest volume on record and a level that had not been
+achieved since the early 1970s. This was 4.82 million bags above the average of the preceding five coffee
+years (14.37 million bags). Moreover, the region’s export-to-production ratio reached 80.4%, exceeding the
+five-year average by 6.9 percentage points. This suggests that export performance in coffee year 2024/25
+was supported not only by current production but also by a drawdown of accumulated stocks, encouraged
+by historically high prices, with the I-CIP averaging a record 306.6 US cents/lb during the year.
+In the absence of the additional support provided by stock liquidation in the previous year, export volumes
+returned to more typical levels in coffee year 2025/26, despite production increasing by 4.7%. The reduction
+in exports, therefore, appears to have reflected a normalization of supply dynamics rather than a weakening
+of underlying production capacity.
+Caribbean, Central America and Mexico
+Exports from the Caribbean, Central America & Mexico region totalled 16.01 million bags in coffee year
+2025/26, the highest volume since 2020/21. The increase of 0.70 million bags compared with coffee year
+2024/25 was driven principally by Honduras and Guatemala, whose combined gains more than offset
+declines in Mexico, Nicaragua and Costa Rica.
+Honduras accounted for 34.9% of regional exports in coffee year 2025/26, up from 25.6% in 2010/11.
+Nicaragua’s share also increased over the same period, from 10.2% to 13.3%.
+Figure XLIX: Exports of all forms of coffee – Figure L: Changes in exports of all forms of coffee
+Caribbean, Central America & Mexico by origin– Caribbean, Central America & Mexico
+Coffee Market Report – November 2026 22
+Figure LI: Share of regional exports by origin –
+Caribbean, Central America & Mexico
+40.0%
+35.0%
+30.0%
+25.0%
+20.0%
+15.0%
+10.0%
+5.0%
+0.0%
+2010/11 2025/26
+Key country drivers
+• Honduras retained its position as the region's largest exporter in coffee year 2025/26, shipping
+5.59 million bags, equivalent to 34.9% of the region’s total exports. Compared with coffee year
+2024/25, exports increased by 19.3%, representing an additional 0.90 million bags. During coffee
+year 2025/26, Honduras alone accounted for almost half of the region's total increase in exports.
+• Guatemala recorded the strongest growth among the region’s major exporters. Exports increased
+to 3.61 million bags in coffee year 2025/26 from 2.98 million bags in 2024/25, up 21.0%.
+Guatemala reinforced its position as the region's second-largest exporter and, together with
+Honduras, was responsible for the bulk of regional export expansion.
+• Mexico’s exports fell by 12.0% to 3.10 million bags in coffee year 2025/26, compared with
+3.52 million bags in 2024/25. Despite higher production, export volumes retreated from the
+unusually strong levels achieved in 2024/25. Mexico made the largest negative contribution to
+regional export growth.
+• Nicaragua exported 2.12 million bags in coffee year 2025/26, down from 2.43 million bags in
+coffee year 2024/25, representing a decline of 12.4%. Production also fell by 9.2% to 2.46 million
+bags. The reduction in output contributed to lower export availability, making Nicaragua one of
+the region's primary negative contributors to export growth in coffee year 2025/26.
+• Costa Rica exported 0.94 million bags in coffee year 2025/26, compared with 1.11 million bags in
+2024/25, a decline of 15.5%. Production decreased by 11.1% to 1.20 million bags, limiting the
+supplies available for export. The country’s performance continued a longer-term trend of
+constrained production and export availability, preventing the country from fully benefiting from
+relatively strong international prices.
+Higher regional production supported export growth. The region’s production increased to
+19.92 million bags in coffee year 2025/26 from 18.87 million bags in coffee year 2024/25.
+South America
+Coffee exports from South America declined by 6.3% to 57.26 million bags in coffee year 2025/26, from a
+record 61.13 million bags in 2024/25. The decline was driven primarily by lower shipments from Brazil and
+Colombia, which more than offset the recovery recorded by Peru. Nevertheless, South America remained the
+Coffee Market Report – November 2026 23
+%
+,erahS
+Costa Rica
+Guatemala
+Honduras
+Mexico
+Nicaragua
+Others
+world’s largest exporting region, accounting for 40.2% of exports. This reduction in exports followed two
+exceptionally strong coffee years, 2023/24 and 2024/25, when shipments exceeded 60 million bags.
+Colombia’s share of South American exports reached 21.2% in coffee year 2025/26, compared with 16.6%
+in 2010/11. This remained well below the record share of 41.9% in coffee year 1992/93.
+Figure LII: Exports of all forms of coffee – South Figure LIII: Changes in exports of all forms of
+America coffee by origin – South America
+Figure LIV: Share of exports – South America
+Key country drivers
+• Brazil remained the region's largest exporter, shipping 40.2 million bags in coffee year 2025/26.
+Nevertheless, exports declined by 7.3% from 43.36 million bags in 2024/25, representing a
+reduction of 3.16 million bags. In coffee year 2025/26, this origin accounted for 70.2% of the
+region’s exports.
+• Exports fell despite a 4.8% increase in production, from 62.40 million bags in coffee year 2024/25
+to 65.40 million bags in 2025/26. The export-to-production ratio for Brazil is relatively high,
+averaging 63.2% between coffee years 2010/11 and 2022/23, then rising to an average of 72.2%
+in coffee years 2023/24 and 2024/25. The subsequent decline in exports in coffee year 2025/26
+may partly reflect a return to more typical export levels after two exceptionally strong years,
+stimulated by historically high international coffee prices and supply shortfalls in Viet Nam and
+Indonesia, which may have encouraged the release of accumulated stocks, rather than a
+fundamental deterioration in supply capacity. Reported logistical constraints at the port of Santos
+may also have hampered shipments in 2025/26.
+Coffee Market Report – November 2026 24
+• Colombia exported 12.16 million bags in coffee year 2025/26, down 9.6% from 13.46 million bags
+in 2024/25. Lower production, which fell by 13.9% from 14.87 million bags to 12.8 million bags,
+was a major factor behind the decrease in exports.
+• Peru was the only major exporter in the region to record export growth in coffee year 2025/26.
+Shipments increased to 4.20 million bags in coffee year 2025/26 from 3.7 million bags in 2024/25,
+up 13.4%. Production expanded from 3.86 million bags to 4.20 million bags, an increase of 8.7%,
+supporting the improvement in exports.
+Coffee Market Report – November 2026 25
+Table 1: ICO daily indicator prices and futures prices (US cents/lb)
+ICO Colombian Other Brazilian
+Composite Milds Milds Naturals Robustas New York* London*
+Monthly averages
+Dec-25 304.67 382.32 381.14 355.38 190.53 347.71 178.87
+Jan-26 296.89 371.59 363.94 343.77 192.52 334.99 180.23
+Feb-26 267.57 330.89 321.35 308.62 179.73 288.76 166.06
+Mar-26 273.70 337.45 334.34 320.51 176.77 290.18 161.91
+Apr-26 266.24 334.56 331.22 313.76 164.65 284.63 150.65
+May-26 256.05 323.45 315.42 293.73 166.51 268.18 151.79
+Jun-26 248.90 324.60 307.83 272.01 169.39 256.75 155.90
+Jul-26 287.26 383.39 358.65 320.69 184.78 310.34 172.73
+Aug-26 287.29 387.46 361.31 322.24 180.63 313.20 167.63
+Sep-26 262.18 356.15 329.44 290.20 167.49 280.68 154.28
+Oct-26 261.26 357.85 334.99 294.49 164.19 285.10 152.56
+Nov-26 246.00 339.23 319.71 278.49 150.56 268.98 138.94
+% change between Oct-26 and Nov-26
+-5.8% -5.2% -4.6% -5.4% -8.3% -5.7% -8.9%
+Volatility (%)
+Oct-26 8.7% 8.3% 9.0% 10.1% 7.7% 10.7% 8.5%
+Nov-26 7.8% 7.4% 8.4% 9.2% 7.6% 9.6% 7.8%
+Variation between Oct-26 and Nov-26
+-0.9 -0.9 -0.6 -0.9 -0.1 -1.1 -0.7
+* Average prices for 2nd and 3rd positions *Volatility variation is rounded
+Table 2: Price differentials (US cents/lb)
+Colombian Colombian Colombian Brazilian
+Milds Milds Milds Other Milds Other Milds Naturals New York*
+Brazilian Brazilian
+Other Milds Naturals Robustas Naturals Robustas Robustas London*
+Dec-25 1.18 26.95 191.80 25.76 190.61 164.85 168.85
+Jan-26 7.65 27.83 179.08 20.18 171.42 151.25 154.75
+Feb-26 9.54 22.27 151.16 12.73 141.62 128.89 122.70
+Mar-26 3.12 16.95 160.69 13.83 157.57 143.74 128.27
+Apr-26 3.34 20.80 169.92 17.46 166.58 149.12 133.99
+May-26 8.03 29.72 156.94 21.69 148.91 127.21 116.39
+Jun-26 16.78 52.59 155.21 35.82 138.44 102.62 100.86
+Jul-26 24.74 62.70 198.61 37.96 173.86 135.91 137.61
+Aug-26 26.15 65.21 206.82 39.06 180.67 141.61 145.56
+Sep-26 26.71 65.95 188.66 39.25 161.96 122.71 126.40
+Oct-26 22.86 63.36 193.66 40.50 170.80 130.30 132.54
+Nov-26 19.52 60.74 188.67 41.22 169.16 127.94 130.03
+% change between Oct-26 and Nov-26
+-14.6% -4.1% -2.6% 1.8% -1.0% -1.8% -1.9%
+* Average prices for 2nd and 3rd positions
+Coffee Market Report – November 2026 26
+Table 3: Summary of supply, demand and balance – Million 60-kg Bags
+SUMMARY 2020/21 2021/22 2022/23 2023/24 2024/25 2025/26
+Arabica Production 101.3 94.6 96.1 101.1 101.6 104.4
+Robustas Production 70.0 73.8 73.9 70.5 74.4 79.2
+Total Production 171.3 168.4 170.0 171.6 175.9 183.6
+Consumption 170.9 176.8 173.7 174.6 182.2 180.6
+Balance 0.5 -8.5 -3.7 -3.0 -6.2 3.0
+TOTAL PRODUCTION - REGIONS 2020/21 2021/22 2022/23 2023/24 2024/25 2025/26
+Asia & Oceania 49.9 52.9 52.8 47.0 50.4 54.6
+South America 82.8 77.2 79.5 85.2 82.8 84.1
+Central America & Mexico 19.9 18.7 18.7 17.9 18.9 19.9
+Africa 18.7 19.6 19.0 21.5 23.9 25.0
+TOTAL CONSUMPTION - REGIONS 2020/21 2021/22 2022/23 2023/24 2024/25 2025/26
+Europe 52.4 55.3 53.5 52.8 54.8 55.1
+Asia & Oceania 42.6 44.4 45.5 47.6 48.9 48.5
+North America 30.2 31.3 28.7 27.8 30.2 28.5
+South America 26.9 27.4 28.1 28.2 28.8 28.8
+Central America & Mexico 5.8 6.0 6.0 6.1 6.2 6.3
+Caribbean 0.1 0.1 0.1 0.1 0.1 0.1
+Africa 12.8 12.4 11.9 12.2 13.3 13.4
+Table 4: Total exports by coffee group
+Oct-25 Oct-26 % change Year to Date Coffee Year
+2025/26 2026/27 % change
+TOTAL 10,999 11,980 8.9% 10,999 11,980 8.9%
+Arabicas 7,186 7,622 6.1% 7,186 7,622 6.1%
+Colombian Milds 1,128 1,235 9.5% 1,128 1,235 9.5%
+Other Milds 1,635 1,581 -3.3% 1,635 1,581 -3.3%
+Brazilian Naturals 4,423 4,806 8.7% 4,423 4,806 8.7%
+Robustas 3,812 4,358 14.3% 3,812 4,358 14.3%
+In thousand 60-kg bags
+Monthly trade statistics are available upon subscription
+Table 5: Certified stocks on the New York and London futures markets
+Dec-25 Jan-26 Feb-26 Mar-26 Apr-26 May-26 Jun-26 Jul-26 Aug-26 Sep-26 Oct-26 Nov-26
+New York 0.48 0.46 0.52 0.61 0.55 0.48 0.41 0.29 0.24 0.26 0.23 0.30
+London 0.71 0.76 0.76 0.68 0.65 0.64 0.68 0.69 0.83 0.87 1.13 0.98
+In million 60-kg bags
+Coffee Market Report – November 2026 27
+Annex I – Glossary of financial terms used in the CMR
+Arbitrage - the simultaneous purchase and exceeds the nearby price by more than
+sale of the same or a similar commodity in storage, insurance and financing costs.
+two markets to profit from a price difference;
+Daily price movements - the changes in a
+in coffee, it is also the price gap between the
+contract's price from one day's settlement to
+New York Arabica and London Robusta ICE
+the next.
+futures markets.
+Default risk - the risk that a party to a
+Backwardation - a market structure in which
+contract fails to meet its financial
+prices for nearby delivery are higher than
+obligations.
+prices for later delivery, usually a sign of tight
+immediate supply. Deferred month - any futures delivery month
+later than the nearest one.
+Bearish - an expectation or a factor pointing
+to lower prices. Deliverable stocks - stocks that meet the
+exchange's rules on origin, quality and
+Bullish - an expectation or a factor pointing
+location which can therefore be tendered
+to higher prices.
+against a futures contract.
+Carry-over stocks - stocks left unsold or
+Differentials - price differences between ICO
+unused at the end of one crop year and
+group indicators or premiums and discounts
+carried into the next.
+applied to a reference price, typically a
+Certified exchange stocks - coffee stocks that futures price, reflecting origin, quality and
+the ICE exchange has graded and approved availability.
+as meeting its quality standards. These are
+Downside risks - factors that could push
+held in exchange-licensed warehouses and
+prices down, below what is currently
+are available for delivery against
+expected.
+futures contracts.
+Forward-looking - prices or indicators that
+Clearing system - an arrangement in which a
+reflect expectations of future conditions
+clearing house stands between buyers and
+rather than present or past ones.
+sellers, guarantees each trade, collects
+margins and settles gains and losses daily. Front months - the nearest delivery months,
+usually the most actively traded.
+Contango - a market structure in which prices
+for later delivery are higher than prices for Fundamentals - the physical supply and
+nearby delivery. This is typically seen when demand factors that drive prices: production,
+supply is ample and reflects the cost of consumption, trade, stocks and weather.
+storing and financing stocks.
+Future delivery - the delivery of a commodity
+Cost-of-carry return - the return from holding at a set later date, at a price and on terms
+physical stocks and selling them forward, agreed today.
+earned when the price for later delivery
+Coffee Market Report – November 2026 28
+Futures curve - the line formed by the prices anticipated price increase or to hedge
+of futures contracts across successive against rising purchase costs.
+delivery months at a given time. Its slope
+Long-dated coverage - the buying or hedging
+shows whether the market is in contango or
+of requirements for delivery periods far into
+backwardation.
+the future, well beyond a buyer's immediate
+Futures margin - the amount of money that a needs.
+market participant must deposit and
+Margin calls - demands from a broker or
+maintain with a broker when opening a
+clearing house for additional funds.
+futures position. It is not a down payment
+and the participant does not own the Market structure - the relationship between
+underlying commodity. Futures margin prices for different delivery months, that is,
+generally represents a relatively small whether the futures curve is in contango or
+proportion of the notional value of the backwardation.
+contract, typically 3-12%, although it may be
+Material premium - a price difference above
+higher during periods of elevated market risk
+a reference price that is large enough to
+or volatility.
+affect commercial decisions.
+Headwind - a factor that slows or works
+Near-month contracts - the futures contracts
+against a market trend.
+closest to expiry.
+ICE margin requirements - the minimum
+Net long position - the difference between
+deposits set by ICE that traders must post to
+total long and short positions held by a
+open and keep positions in its futures
+group of traders when long positions are the
+contracts. They are adjusted as volatility
+larger. It shows that the group, on balance, is
+changes.
+positioned for higher prices.
+Inverted - a market in which nearby prices
+Non-commercial - market participants, such
+stand above prices for later delivery. Another
+as investment funds, who primarily trade
+word for a market in backwardation.
+futures contracts to profit from price
+Leverage - the control of a large contract movements rather than to hedge risks
+value with a small deposit, which magnifies associated with physical coffee transactions.
+both gains and losses.
+Non-commercial long positions - futures
+Leveraged positions - positions whose bought and held by non-commercial traders,
+contract value is several times the funds such as investment funds, in expectation of
+deposited to hold them. higher prices.
+Liquidity - the ease with which contracts can Open interest - the total number of futures
+be bought or sold quickly without moving contracts outstanding, that is, not yet closed
+the price. out or settled by delivery; a measure of
+market participation.
+Long position - a position taken by buying
+futures contracts, which gains in value when Outright-margin requirements - the margins
+prices rise, either to profit from an due on a single long or short position that is
+Coffee Market Report – November 2026 29
+not offset by an opposite position in another Speculative markets - markets in which
+delivery month. participants trade to profit from price
+changes rather than to buy, sell or hedge the
+Premium for immediate delivery - the extra
+physical commodity.
+amount buyers pay for coffee available now
+rather than at a later date. Spot price - the price of a commodity for
+immediate delivery and payment.
+Short covering - the buying back of futures
+previously sold in order to close short Total commercial - the combined futures
+positions, which tends to push prices up. positions, long and short, of commercial
+traders: the producers, traders and roasters
+Short positions - futures sold but not yet
+who use futures to hedge their physical
+bought back, which gain when prices fall;
+coffee business.
+held to profit from a decline or to hedge
+physical coffee owned. Trading session - the daily period during
+which the exchange is open for trading a
+Short term - the near horizon, usually days to
+contract.
+a few months, in which prices respond to
+current market conditions rather than to
+structural change.
+Coffee Market Report – November 2026 30
+Explanatory Note for Table 3
+For each year, the Secretariat uses statistics received from Members to provide estimates and
+forecasts for annual production, consumption, trade and stocks. As noted in paragraph 100 of
+document ICC-120-16, these statistics can be supplemented and complemented by data from other
+sources when information received from Members is incomplete, delayed or inconsistent. The
+Secretariat also considers multiple sources for generating supply and demand balance sheets for non-
+Members.
+The Secretariat uses the concept of the marketing year, that is the coffee year commencing on
+1 October of each year, when looking at the global supply and demand balance. Coffee-producing
+countries are located in different regions around the world, with various crop years, i.e. the 12-month
+period from one harvest to the next. The crop years currently used by the Secretariat commence on 1
+April, 1 July and 1 October. To maintain consistency, the Secretariat converts production data from a
+crop year basis to a marketing year basis depending on the harvest months for each country. Using a
+coffee year basis for the global coffee supply and demand, as well as prices, ensures that analysis of
+the market situation occurs within the same time period.
+For example, the 2023/24 coffee year began on 1 October 2023 and ended 30 September 2024.
+However, for producers with crop years commencing on 1 April, the crop year production occurs across
+two coffee years. Brazil’s 2023/24 crop year began on 1 April 2023 and finished 31 March 2024,
+covering the first half of coffee year 2023/24 (October 2023–March 2024). However, Brazil’s 2024/25
+crop year commenced 1 April 2024 and ended on 31 March 2025, covering the latter half of coffee
+year 2023/24 (April–September 2024). To estimate production for coffee year 2023/24, the
+Secretariat therefore allocates a portion of the April–March 2023/24 crop year production and a
+portion of the April–March 2024/25 production into 2023/24 coffee year production.
+It should be noted that while estimates for coffee year production are created for each individual
+country, these are made for the purpose of creating a consistent aggregated supply-demand balance
+for analytical purposes and do not represent the production occurring on the ground within the
+individual countries.
+Note:
+Materials provided may be used, reproduced, or transmitted, in whole or in part, in any form or by any
+means, electronic or mechanical, including photocopying, recording or the use of any information
+storage and retrieval system, if the International Coffee Organization (ICO) is clearly acknowledged
+as the source.
+* * * * *
+Coffee Market Report – November 2026 31
